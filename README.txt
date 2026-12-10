@@ -1,7 +1,7 @@
 SECURE LOGIN SYSTEM WITH DASHBOARD
 CS 305 / CIT 332: Software Engineering - Task 12, Skeleton Project
 
-Name:       Dejon Cashwaters
+Name:       dejoncashwaters
 Student ID: 901936802
 
 
