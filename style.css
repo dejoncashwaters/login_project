@@ -1,0 +1,78 @@
+/* style.css - shared by the login and dashboard pages */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: #e8eef4;
+    color: #1d2b3a;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card {
+    width: 100%;
+    max-width: 360px;
+    padding: 32px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(29, 43, 58, 0.15);
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: 26px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 10px;
+    border: 1px solid #8a99a8;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.checkbox {
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+button,
+.button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    background: #1f5f99;
+    color: #ffffff;
+    font-size: 16px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover,
+.button:hover {
+    background: #174a78;
+}
+
+.error {
+    padding: 10px;
+    border-radius: 4px;
+    background: #fdecea;
+    color: #a12622;
+}
